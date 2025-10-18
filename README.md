@@ -5,8 +5,6 @@ CoinTracker Prototype:
 - Add/Remove bitcoin addresses
 - Synchronize wallet transactions for tracked addresses
 - Retrieve current balances and transactions for each address
-- **No native deps** (runs on Node 18–22) using JSON persistence
-- **Complete tests** with Jest + Supertest (coverage enabled)
 - Deterministic mock for Blockchair to keep tests and local dev stable
 
 ## Quickstart
