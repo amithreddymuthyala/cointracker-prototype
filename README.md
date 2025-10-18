@@ -1,6 +1,6 @@
-# CoinTracker Prototype (Fixed: JSON Persistence + Tests)
+# CoinTracker Prototype
 
-This is a small, human-written prototype that satisfies the CoinTracker assignment:
+CoinTracker Prototype:
 
 - Add/Remove bitcoin addresses
 - Synchronize wallet transactions for tracked addresses
